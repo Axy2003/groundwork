@@ -2,7 +2,7 @@
 
 Working name: **Groundwork** (an original name; easy to change). Tagline: *"A roadmap from RAG to agents, with the evals to prove it works."*
 
-Status (Dec 25): build steps 1 to 3 done in React, content batch 1 in progress (F1, F2, R1–R6: 83 pages). Deployed to GitHub Pages.
+Status (Dec 25): build steps 1 to 3 done in React, content batch 1 in progress (F1, F2, R1–R8: 100 pages). Deployed to GitHub Pages.
 
 ---
 
@@ -828,7 +828,7 @@ Each step ends with something you can open and check.
 1. ✅ **Skeleton** — React + Vite project, `roadmap.json` with all 44 nodes and edges, empty topic stubs generated from section 4 (title + difficulty only). Result: every page exists and links work.
 2. ✅ **Roadmap and checklists** — SVG graph, node pages, topic checkboxes, progress bars, localStorage, export/import. Result: the site is usable as a tracker even before content is written.
 3. ✅ **Filters and search** — all-topics page, filters, in-memory search. Study plan page. Interview drill (moved up from step 8).
-4. **Content batch 1: Foundations + RAG.** ✅ F1, F2, R1–R6 done. R7–R9 next.
+4. **Content batch 1: Foundations + RAG.** ✅ F1, F2, R1–R8 done. R9 next.
 5. **Content batch 2: Evaluation (E1–E8)**.
 6. **Content batch 3: Advanced RAG, GraphRAG (R10–R12, F3, G1–G7)**.
 7. **Content batch 4: Agents and agent eval (A1–A11, E9, E10)**.

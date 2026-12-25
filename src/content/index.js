@@ -5,5 +5,6 @@ import ragBasics from "./rag-basics.js";
 import ragIngest from "./rag-ingest.js";
 import embeddings from "./embeddings.js";
 import retrieval from "./retrieval.js";
+import queryRerank from "./query-rerank.js";
 
-export default { ...foundations, ...ragBasics, ...ragIngest, ...embeddings, ...retrieval };
+export default { ...foundations, ...ragBasics, ...ragIngest, ...embeddings, ...retrieval, ...queryRerank };
