@@ -1,0 +1,3646 @@
+{
+ "nodes": [
+  {
+   "id": "F1",
+   "title": "LLM Basics",
+   "track": "Foundations",
+   "added": true,
+   "topics": [
+    {
+     "id": "f1-tokens-and-tokenization",
+     "title": "Tokens and tokenization",
+     "level": "basic",
+     "added": true
+    },
+    {
+     "id": "f1-context-window-and-its-cost",
+     "title": "Context window and its cost",
+     "level": "basic",
+     "added": true
+    },
+    {
+     "id": "f1-temperature-top-p-and-sampling",
+     "title": "Temperature, top-p and sampling",
+     "level": "basic",
+     "added": true
+    },
+    {
+     "id": "f1-knowledge-cutoff-and-why-models-hallucinate",
+     "title": "Knowledge cutoff and why models hallucinate",
+     "level": "basic",
+     "added": true
+    },
+    {
+     "id": "f1-model-choice-size-latency-cost-trade-offs",
+     "title": "Model choice: size, latency, cost trade-offs",
+     "level": "core",
+     "added": true
+    },
+    {
+     "id": "f1-prompt-caching-and-token-pricing",
+     "title": "Prompt caching and token pricing",
+     "level": "core",
+     "added": true
+    }
+   ],
+   "layer": 0,
+   "slot": 0,
+   "width": 2
+  },
+  {
+   "id": "F2",
+   "title": "Prompting & Structured Output",
+   "track": "Foundations",
+   "added": true,
+   "topics": [
+    {
+     "id": "f2-system-vs-user-prompts",
+     "title": "System vs user prompts",
+     "level": "basic",
+     "added": true
+    },
+    {
+     "id": "f2-few-shot-prompting",
+     "title": "Few-shot prompting",
+     "level": "basic",
+     "added": true
+    },
+    {
+     "id": "f2-structured-outputs-and-json-schema",
+     "title": "Structured outputs and JSON schema",
+     "level": "core",
+     "added": true
+    },
+    {
+     "id": "f2-output-validation-and-retries",
+     "title": "Output validation and retries",
+     "level": "core",
+     "added": true
+    }
+   ],
+   "layer": 1,
+   "slot": 0,
+   "width": 1
+  },
+  {
+   "id": "F3",
+   "title": "Guardrails",
+   "track": "Foundations",
+   "added": true,
+   "topics": [
+    {
+     "id": "f3-input-and-output-guardrails",
+     "title": "Input and output guardrails",
+     "level": "core",
+     "added": true
+    },
+    {
+     "id": "f3-pii-detection-and-redaction",
+     "title": "PII detection and redaction",
+     "level": "core",
+     "added": true
+    },
+    {
+     "id": "f3-topic-and-policy-filters",
+     "title": "Topic and policy filters",
+     "level": "core",
+     "added": true
+    },
+    {
+     "id": "f3-guardrail-evaluation-false-positives-vs-misses",
+     "title": "Guardrail evaluation: false positives vs misses",
+     "level": "advanced",
+     "added": true
+    }
+   ],
+   "layer": 11,
+   "slot": 0,
+   "width": 4
+  },
+  {
+   "id": "R1",
+   "title": "RAG Fundamentals",
+   "track": "RAG",
+   "added": false,
+   "topics": [
+    {
+     "id": "r1-what-is-rag",
+     "title": "What is RAG?",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r1-why-rag-knowledge-cutoff",
+     "title": "Why RAG: knowledge cutoff",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r1-why-rag-hallucinations",
+     "title": "Why RAG: hallucinations",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r1-why-rag-domain-specific-knowledge",
+     "title": "Why RAG: domain-specific knowledge",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r1-why-rag-frequently-changing-information",
+     "title": "Why RAG: frequently changing information",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r1-why-rag-context-limitations",
+     "title": "Why RAG: context limitations",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r1-rag-vs-fine-tuning-vs-long-context",
+     "title": "RAG vs fine-tuning vs long context",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r1-naive-rag-architecture",
+     "title": "Naive RAG architecture",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r1-the-8-step-rag-pipeline",
+     "title": "The 8-step RAG pipeline (ingest, preprocess, chunk, embed, store, retrieve, build context, generate)",
+     "level": "basic",
+     "added": false
+    }
+   ],
+   "layer": 2,
+   "slot": 0,
+   "width": 2
+  },
+  {
+   "id": "R2",
+   "title": "Document Processing",
+   "track": "RAG",
+   "added": false,
+   "topics": [
+    {
+     "id": "r2-document-loaders-and-ingestion-pipelines",
+     "title": "Document loaders and ingestion pipelines",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r2-formats-pdf",
+     "title": "Formats: PDF",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r2-formats-docx",
+     "title": "Formats: DOCX",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r2-formats-csv",
+     "title": "Formats: CSV",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r2-formats-html",
+     "title": "Formats: HTML",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r2-formats-json",
+     "title": "Formats: JSON",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r2-formats-markdown",
+     "title": "Formats: Markdown",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r2-text-extraction-and-preprocessing",
+     "title": "Text extraction and preprocessing",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r2-cleaning-and-normalization",
+     "title": "Cleaning and normalization",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r2-ocr-and-layout-aware-parsing",
+     "title": "OCR and layout-aware parsing",
+     "level": "core",
+     "added": true
+    },
+    {
+     "id": "r2-handling-tables-images-and-structured-documents",
+     "title": "Handling tables, images and structured documents",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "r2-metadata-extraction-and-enrichment",
+     "title": "Metadata extraction and enrichment",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r2-document-deduplication",
+     "title": "Document deduplication",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r2-incremental-ingestion-and-document-updates",
+     "title": "Incremental ingestion and document updates",
+     "level": "advanced",
+     "added": false
+    }
+   ],
+   "layer": 3,
+   "slot": 0,
+   "width": 5
+  },
+  {
+   "id": "R3",
+   "title": "Chunking",
+   "track": "RAG",
+   "added": false,
+   "topics": [
+    {
+     "id": "r3-fixed-size-chunking",
+     "title": "Fixed-size chunking",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r3-recursive-character-splitting",
+     "title": "Recursive character splitting",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r3-sentence-based-chunking",
+     "title": "Sentence-based chunking",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r3-semantic-chunking",
+     "title": "Semantic chunking",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r3-structure-aware-chunking",
+     "title": "Structure-aware chunking",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r3-chunk-size-and-chunk-overlap",
+     "title": "Chunk size and chunk overlap",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r3-parent-child-chunking",
+     "title": "Parent-child chunking",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r3-why-chunk-boundaries-matter",
+     "title": "Why chunk boundaries matter",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r3-how-chunk-size-affects-retrieval-quality",
+     "title": "How chunk size affects retrieval quality",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r3-when-overlap-helps-and-when-it-hurts",
+     "title": "When overlap helps and when it hurts",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r3-preserving-document-context-across-chunks",
+     "title": "Preserving document context across chunks",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "r3-late-chunking",
+     "title": "Late chunking",
+     "level": "advanced",
+     "added": true
+    }
+   ],
+   "layer": 4,
+   "slot": 0,
+   "width": 6
+  },
+  {
+   "id": "R4",
+   "title": "Embeddings",
+   "track": "RAG",
+   "added": false,
+   "topics": [
+    {
+     "id": "r4-what-are-embeddings",
+     "title": "What are embeddings?",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r4-how-embedding-models-work",
+     "title": "How embedding models work (conceptual)",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r4-dense-vs-sparse-embeddings",
+     "title": "Dense vs sparse embeddings",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r4-embedding-dimensions",
+     "title": "Embedding dimensions",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r4-cosine-similarity",
+     "title": "Cosine similarity",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r4-dot-product-similarity",
+     "title": "Dot product similarity",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r4-euclidean-distance",
+     "title": "Euclidean distance",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r4-semantic-vs-keyword-similarity",
+     "title": "Semantic vs keyword similarity",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r4-embedding-model-selection",
+     "title": "Embedding model selection (MTEB leaderboard)",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r4-embedding-model-evaluation",
+     "title": "Embedding model evaluation",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r4-matryoshka-embeddings-and-dimension-truncation",
+     "title": "Matryoshka embeddings and dimension truncation",
+     "level": "advanced",
+     "added": true
+    },
+    {
+     "id": "r4-fine-tuning-an-embedding-model",
+     "title": "Fine-tuning an embedding model",
+     "level": "advanced",
+     "added": true
+    },
+    {
+     "id": "r4-quantization-binary-and-int8-embeddings",
+     "title": "Quantization: binary and int8 embeddings",
+     "level": "advanced",
+     "added": true
+    }
+   ],
+   "layer": 3,
+   "slot": 1,
+   "width": 5
+  },
+  {
+   "id": "R5",
+   "title": "Vector Databases & ANN",
+   "track": "RAG",
+   "added": false,
+   "topics": [
+    {
+     "id": "r5-approximate-nearest-neighbours",
+     "title": "Approximate nearest neighbours (ANN)",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r5-hnsw-indexing",
+     "title": "HNSW indexing",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "r5-ivf-indexing",
+     "title": "IVF indexing",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "r5-product-quantization",
+     "title": "Product quantization",
+     "level": "advanced",
+     "added": true
+    },
+    {
+     "id": "r5-metadata-filtering",
+     "title": "Metadata filtering (pre- vs post-filtering)",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r5-vector-db-operations-insert-update-delete-search",
+     "title": "Vector DB operations: insert, update, delete, search",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r5-namespaces-and-collections",
+     "title": "Namespaces and collections",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r5-tools-to-explore-pinecone-qdrant-weaviate-chroma-faiss",
+     "title": "Tools to explore: Pinecone, Qdrant, Weaviate, Chroma, FAISS",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r5-pgvector-and-just-use-postgres",
+     "title": "pgvector and \"just use Postgres\"",
+     "level": "core",
+     "added": true
+    },
+    {
+     "id": "r5-choosing-a-vector-db",
+     "title": "Choosing a vector DB",
+     "level": "core",
+     "added": true
+    }
+   ],
+   "layer": 4,
+   "slot": 1,
+   "width": 6
+  },
+  {
+   "id": "R6",
+   "title": "Retrieval Strategies",
+   "track": "RAG",
+   "added": false,
+   "topics": [
+    {
+     "id": "r6-dense-retrieval",
+     "title": "Dense retrieval",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r6-sparse-retrieval",
+     "title": "Sparse retrieval (BM25)",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r6-keyword-search",
+     "title": "Keyword search",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r6-semantic-search",
+     "title": "Semantic search",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r6-hybrid-search",
+     "title": "Hybrid search",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r6-metadata-based-filtering",
+     "title": "Metadata-based filtering",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r6-maximum-marginal-relevance",
+     "title": "Maximum Marginal Relevance (MMR)",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r6-parent-document-retrieval",
+     "title": "Parent-document retrieval",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r6-contextual-retrieval",
+     "title": "Contextual retrieval",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "r6-self-query-retrieval",
+     "title": "Self-query retrieval",
+     "level": "core",
+     "added": false
+    }
+   ],
+   "layer": 5,
+   "slot": 0,
+   "width": 4
+  },
+  {
+   "id": "R7",
+   "title": "Query Transformation",
+   "track": "RAG",
+   "added": false,
+   "topics": [
+    {
+     "id": "r7-multi-query-retrieval",
+     "title": "Multi-query retrieval",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r7-query-expansion",
+     "title": "Query expansion",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r7-query-rewriting",
+     "title": "Query rewriting",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r7-hypothetical-document-embeddings",
+     "title": "Hypothetical Document Embeddings (HyDE)",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "r7-query-decomposition-into-sub-questions",
+     "title": "Query decomposition into sub-questions",
+     "level": "advanced",
+     "added": true
+    },
+    {
+     "id": "r7-query-routing",
+     "title": "Query routing",
+     "level": "core",
+     "added": true
+    }
+   ],
+   "layer": 6,
+   "slot": 0,
+   "width": 5
+  },
+  {
+   "id": "R8",
+   "title": "Reranking",
+   "track": "RAG",
+   "added": false,
+   "topics": [
+    {
+     "id": "r8-what-is-reranking",
+     "title": "What is reranking?",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r8-retrieval-vs-reranking",
+     "title": "Retrieval vs reranking",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r8-cross-encoder-vs-bi-encoder",
+     "title": "Cross-encoder vs bi-encoder",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r8-reciprocal-rank-fusion",
+     "title": "Reciprocal Rank Fusion (RRF)",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r8-cohere-rerank",
+     "title": "Cohere Rerank",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r8-bge-reranker",
+     "title": "BGE Reranker",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r8-top-k-selection",
+     "title": "Top-K selection",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r8-relevance-scoring",
+     "title": "Relevance scoring",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r8-reranking-latency-and-cost-trade-offs",
+     "title": "Reranking latency and cost trade-offs",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "r8-llm-based-reranking",
+     "title": "LLM-based reranking",
+     "level": "advanced",
+     "added": true
+    },
+    {
+     "id": "r8-colbert-and-late-interaction",
+     "title": "ColBERT and late interaction",
+     "level": "advanced",
+     "added": true
+    }
+   ],
+   "layer": 6,
+   "slot": 1,
+   "width": 5
+  },
+  {
+   "id": "R9",
+   "title": "Context Construction & Generation",
+   "track": "RAG",
+   "added": false,
+   "topics": [
+    {
+     "id": "r9-context-window-management",
+     "title": "Context window management",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r9-context-compression",
+     "title": "Context compression",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "r9-contextual-relevance",
+     "title": "Contextual relevance",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r9-context-ordering",
+     "title": "Context ordering",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r9-lost-in-the-middle-problem",
+     "title": "Lost-in-the-middle problem",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r9-prompt-construction-for-rag",
+     "title": "Prompt construction for RAG",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r9-grounded-generation",
+     "title": "Grounded generation",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r9-citation-generation",
+     "title": "Citation generation",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r9-source-attribution",
+     "title": "Source attribution",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r9-handling-insufficient-context",
+     "title": "Handling insufficient context",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r9-abstention-mechanisms",
+     "title": "Abstention mechanisms",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "r9-hallucination-mitigation",
+     "title": "Hallucination mitigation",
+     "level": "core",
+     "added": false
+    }
+   ],
+   "layer": 7,
+   "slot": 0,
+   "width": 3
+  },
+  {
+   "id": "R10",
+   "title": "Advanced RAG Architectures",
+   "track": "RAG",
+   "added": false,
+   "topics": [
+    {
+     "id": "r10-naive-rag",
+     "title": "Naive RAG",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "r10-advanced-rag",
+     "title": "Advanced RAG",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r10-modular-rag",
+     "title": "Modular RAG",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r10-corrective-rag",
+     "title": "Corrective RAG (CRAG)",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "r10-self-rag",
+     "title": "Self-RAG",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "r10-adaptive-rag",
+     "title": "Adaptive RAG",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "r10-agentic-rag",
+     "title": "Agentic RAG",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "r10-multi-hop-rag",
+     "title": "Multi-hop RAG",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "r10-iterative-retrieval",
+     "title": "Iterative retrieval",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "r10-multi-vector-retrieval",
+     "title": "Multi-vector retrieval",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "r10-multi-modal-rag",
+     "title": "Multi-modal RAG",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "r10-structured-data-rag",
+     "title": "Structured data RAG (text-to-SQL)",
+     "level": "core",
+     "added": false
+    }
+   ],
+   "layer": 8,
+   "slot": 0,
+   "width": 2
+  },
+  {
+   "id": "R11",
+   "title": "Production RAG",
+   "track": "RAG",
+   "added": false,
+   "topics": [
+    {
+     "id": "r11-caching-embeddings-and-retrieval-results",
+     "title": "Caching embeddings and retrieval results",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r11-semantic-caching",
+     "title": "Semantic caching",
+     "level": "core",
+     "added": true
+    },
+    {
+     "id": "r11-asynchronous-ingestion",
+     "title": "Asynchronous ingestion",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r11-background-indexing",
+     "title": "Background indexing",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r11-document-versioning",
+     "title": "Document versioning",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r11-handling-document-deletion",
+     "title": "Handling document deletion",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r11-access-control-and-tenant-isolation",
+     "title": "Access control and tenant isolation",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "r11-retrieval-latency-optimization",
+     "title": "Retrieval latency optimization",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "r11-token-consumption-optimization",
+     "title": "Token consumption optimization",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r11-observability-and-logging",
+     "title": "Observability and logging",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "r11-re-embedding-when-you-change-models",
+     "title": "Re-embedding when you change models",
+     "level": "advanced",
+     "added": true
+    }
+   ],
+   "layer": 9,
+   "slot": 0,
+   "width": 3
+  },
+  {
+   "id": "R12",
+   "title": "RAG Security",
+   "track": "RAG",
+   "added": false,
+   "topics": [
+    {
+     "id": "r12-prompt-injection-in-retrieved-documents",
+     "title": "Prompt injection in retrieved documents",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "r12-data-leakage",
+     "title": "Data leakage",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "r12-unauthorized-document-retrieval",
+     "title": "Unauthorized document retrieval",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "r12-permission-aware-retrieval",
+     "title": "Permission-aware retrieval",
+     "level": "core",
+     "added": true
+    }
+   ],
+   "layer": 10,
+   "slot": 0,
+   "width": 3
+  },
+  {
+   "id": "E1",
+   "title": "ML Metrics",
+   "track": "Evaluation",
+   "added": false,
+   "topics": [
+    {
+     "id": "e1-confusion-matrix",
+     "title": "Confusion matrix",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "e1-accuracy",
+     "title": "Accuracy",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "e1-precision",
+     "title": "Precision",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "e1-recall",
+     "title": "Recall",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "e1-f1-score",
+     "title": "F1-score",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "e1-specificity",
+     "title": "Specificity",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "e1-sensitivity",
+     "title": "Sensitivity",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "e1-roc-auc",
+     "title": "ROC-AUC",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e1-pr-auc",
+     "title": "PR-AUC",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e1-micro-vs-macro-vs-weighted-averaging",
+     "title": "Micro vs macro vs weighted averaging",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e1-mae",
+     "title": "MAE",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "e1-mse",
+     "title": "MSE",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "e1-rmse",
+     "title": "RMSE",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "e1-r",
+     "title": "R\u00b2",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e1-mape",
+     "title": "MAPE",
+     "level": "core",
+     "added": false
+    }
+   ],
+   "layer": 0,
+   "slot": 1,
+   "width": 2
+  },
+  {
+   "id": "E2",
+   "title": "IR Metrics",
+   "track": "Evaluation",
+   "added": false,
+   "topics": [
+    {
+     "id": "e2-precision-k",
+     "title": "Precision@K",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "e2-recall-k",
+     "title": "Recall@K",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "e2-f1-k",
+     "title": "F1@K",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e2-mean-reciprocal-rank",
+     "title": "Mean Reciprocal Rank (MRR)",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e2-mean-average-precision",
+     "title": "Mean Average Precision (MAP)",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e2-ndcg-k",
+     "title": "NDCG@K",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "e2-hit-rate-k",
+     "title": "Hit Rate@K",
+     "level": "basic",
+     "added": false
+    }
+   ],
+   "layer": 6,
+   "slot": 2,
+   "width": 5
+  },
+  {
+   "id": "E3",
+   "title": "RAG Retrieval Eval",
+   "track": "Evaluation",
+   "added": false,
+   "topics": [
+    {
+     "id": "e3-context-precision",
+     "title": "Context precision",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e3-context-recall",
+     "title": "Context recall",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e3-precision-k-recall-k-mrr-map-ndcg-hit-rate-applied-to-rag",
+     "title": "Precision@K, Recall@K, MRR, MAP, NDCG, Hit Rate applied to RAG",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e3-context-relevance",
+     "title": "Context relevance",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e3-retrieval-coverage",
+     "title": "Retrieval coverage",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e3-building-a-retrieval-test-set-from-your-own-documents",
+     "title": "Building a retrieval test set from your own documents",
+     "level": "core",
+     "added": true
+    }
+   ],
+   "layer": 7,
+   "slot": 1,
+   "width": 3
+  },
+  {
+   "id": "E4",
+   "title": "RAG Generation Eval",
+   "track": "Evaluation",
+   "added": false,
+   "topics": [
+    {
+     "id": "e4-faithfulness",
+     "title": "Faithfulness",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e4-answer-relevance",
+     "title": "Answer relevance",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e4-answer-correctness",
+     "title": "Answer correctness",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e4-contextual-relevance",
+     "title": "Contextual relevance",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e4-groundedness",
+     "title": "Groundedness",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e4-hallucination-rate",
+     "title": "Hallucination rate",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e4-citation-accuracy",
+     "title": "Citation accuracy",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e4-completeness",
+     "title": "Completeness",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e4-semantic-similarity",
+     "title": "Semantic similarity",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e4-how-these-metrics-differ",
+     "title": "How these metrics differ (context recall vs context precision vs faithfulness vs answer relevance vs correctness)",
+     "level": "core",
+     "added": false
+    }
+   ],
+   "layer": 8,
+   "slot": 1,
+   "width": 2
+  },
+  {
+   "id": "E5",
+   "title": "End-to-end RAG Eval",
+   "track": "Evaluation",
+   "added": false,
+   "topics": [
+    {
+     "id": "e5-end-to-end-answer-accuracy",
+     "title": "End-to-end answer accuracy",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e5-retrieval-to-generation-effectiveness",
+     "title": "Retrieval-to-generation effectiveness",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "e5-abstention-accuracy",
+     "title": "Abstention accuracy",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "e5-query-resolution-rate",
+     "title": "Query resolution rate",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e5-latency",
+     "title": "Latency",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "e5-token-consumption",
+     "title": "Token consumption",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "e5-cost-per-query",
+     "title": "Cost per query",
+     "level": "basic",
+     "added": false
+    }
+   ],
+   "layer": 9,
+   "slot": 1,
+   "width": 3
+  },
+  {
+   "id": "E6",
+   "title": "Eval Methodologies",
+   "track": "Evaluation",
+   "added": false,
+   "topics": [
+    {
+     "id": "e6-ground-truth-datasets",
+     "title": "Ground-truth datasets",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "e6-golden-datasets",
+     "title": "Golden datasets",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "e6-test-case-generation",
+     "title": "Test case generation",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e6-synthetic-data-generation",
+     "title": "Synthetic data generation",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e6-human-evaluation",
+     "title": "Human evaluation",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "e6-llm-as-a-judge",
+     "title": "LLM-as-a-Judge (overview; deep dive in E7)",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e6-pairwise-evaluation",
+     "title": "Pairwise evaluation",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e6-pointwise-evaluation",
+     "title": "Pointwise evaluation",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e6-reference-based-evaluation",
+     "title": "Reference-based evaluation",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e6-reference-free-evaluation",
+     "title": "Reference-free evaluation",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e6-online-vs-offline-evaluation",
+     "title": "Online vs offline evaluation",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e6-a-b-testing",
+     "title": "A/B testing",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e6-regression-testing",
+     "title": "Regression testing",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e6-adversarial-testing-and-red-teaming",
+     "title": "Adversarial testing and red teaming",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "e6-statistical-significance",
+     "title": "Statistical significance",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "e6-inter-annotator-agreement",
+     "title": "Inter-annotator agreement",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "e6-evaluation-dataset-contamination",
+     "title": "Evaluation dataset contamination",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "e6-evaluation-reproducibility",
+     "title": "Evaluation reproducibility",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "e6-error-analysis-reading-failures-before-picking-metrics",
+     "title": "Error analysis: reading failures before picking metrics",
+     "level": "core",
+     "added": true
+    }
+   ],
+   "layer": 10,
+   "slot": 1,
+   "width": 3
+  },
+  {
+   "id": "E7",
+   "title": "LLM-as-a-Judge",
+   "track": "Evaluation",
+   "added": false,
+   "topics": [
+    {
+     "id": "e7-what-is-llm-as-a-judge",
+     "title": "What is LLM-as-a-Judge?",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "e7-judge-model-selection",
+     "title": "Judge model selection",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e7-evaluation-prompt-design",
+     "title": "Evaluation prompt design",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e7-rubric-based-evaluation",
+     "title": "Rubric-based evaluation",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e7-scoring-scales",
+     "title": "Scoring scales",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e7-binary-vs-numerical-scoring",
+     "title": "Binary vs numerical scoring",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e7-pairwise-comparison",
+     "title": "Pairwise comparison",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e7-position-bias",
+     "title": "Position bias",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "e7-verbosity-bias",
+     "title": "Verbosity bias",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "e7-self-preference-bias",
+     "title": "Self-preference bias",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "e7-judge-calibration",
+     "title": "Judge calibration",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "e7-human-judge-agreement",
+     "title": "Human-judge agreement",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "e7-judge-consistency",
+     "title": "Judge consistency",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "e7-multiple-judge-evaluation",
+     "title": "Multiple-judge evaluation",
+     "level": "advanced",
+     "added": false
+    }
+   ],
+   "layer": 11,
+   "slot": 1,
+   "width": 4
+  },
+  {
+   "id": "E8",
+   "title": "Eval Frameworks & Tools",
+   "track": "Evaluation",
+   "added": false,
+   "topics": [
+    {
+     "id": "e8-ragas-faithfulness-answer-relevancy-context-precision-contex",
+     "title": "Ragas: faithfulness, answer relevancy, context precision, context recall, custom metrics",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e8-deepeval",
+     "title": "DeepEval",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e8-arize-phoenix",
+     "title": "Arize Phoenix",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e8-langsmith",
+     "title": "LangSmith",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e8-trulens",
+     "title": "TruLens",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e8-openai-evals",
+     "title": "OpenAI Evals",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e8-langfuse",
+     "title": "Langfuse",
+     "level": "core",
+     "added": true
+    },
+    {
+     "id": "e8-promptfoo",
+     "title": "Promptfoo",
+     "level": "core",
+     "added": true
+    }
+   ],
+   "layer": 12,
+   "slot": 0,
+   "width": 2
+  },
+  {
+   "id": "E9",
+   "title": "Agent Evaluation",
+   "track": "Evaluation",
+   "added": false,
+   "topics": [
+    {
+     "id": "e9-task-completion-rate",
+     "title": "Task completion rate",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e9-goal-achievement-rate",
+     "title": "Goal achievement rate",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e9-task-success-rate",
+     "title": "Task success rate",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e9-partial-completion-rate",
+     "title": "Partial completion rate",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e9-instruction-following-accuracy",
+     "title": "Instruction following accuracy",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e9-tool-selection-accuracy",
+     "title": "Tool selection accuracy",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e9-tool-calling-accuracy",
+     "title": "Tool calling accuracy",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e9-argument-accuracy",
+     "title": "Argument accuracy",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e9-tool-execution-success-rate",
+     "title": "Tool execution success rate",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e9-tool-routing-accuracy",
+     "title": "Tool routing accuracy",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e9-tool-error-rate",
+     "title": "Tool error rate",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e9-planning-accuracy",
+     "title": "Planning accuracy",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "e9-plan-adherence",
+     "title": "Plan adherence",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "e9-step-efficiency",
+     "title": "Step efficiency",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "e9-reasoning-consistency",
+     "title": "Reasoning consistency",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "e9-recovery-rate",
+     "title": "Recovery rate",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "e9-replanning-success-rate",
+     "title": "Replanning success rate",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "e9-agent-coordination-efficiency",
+     "title": "Agent coordination efficiency",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "e9-handoff-success-rate",
+     "title": "Handoff success rate",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "e9-communication-accuracy",
+     "title": "Communication accuracy",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "e9-task-delegation-accuracy",
+     "title": "Task delegation accuracy",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "e9-conflict-resolution-rate",
+     "title": "Conflict resolution rate",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "e9-multi-agent-task-completion-rate",
+     "title": "Multi-agent task completion rate",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "e9-average-execution-latency",
+     "title": "Average execution latency",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "e9-p95-p99-latency",
+     "title": "P95/P99 latency",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e9-token-consumption",
+     "title": "Token consumption",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "e9-cost-per-successful-task",
+     "title": "Cost per successful task",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e9-tool-calls-per-task",
+     "title": "Tool calls per task",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e9-retry-rate",
+     "title": "Retry rate",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e9-failure-rate",
+     "title": "Failure rate",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e9-loop-rate",
+     "title": "Loop rate",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "e9-trajectory-evaluation-vs-final-answer-evaluation",
+     "title": "Trajectory evaluation vs final-answer evaluation",
+     "level": "advanced",
+     "added": true
+    },
+    {
+     "id": "e9-agent-benchmarks-swe-bench-tau-bench-gaia",
+     "title": "Agent benchmarks: SWE-bench, tau-bench, GAIA",
+     "level": "advanced",
+     "added": true
+    }
+   ],
+   "layer": 12,
+   "slot": 1,
+   "width": 2
+  },
+  {
+   "id": "E10",
+   "title": "Observability & Online Monitoring",
+   "track": "Evaluation",
+   "added": true,
+   "topics": [
+    {
+     "id": "e10-tracing-llm-calls-and-spans",
+     "title": "Tracing LLM calls and spans",
+     "level": "core",
+     "added": true
+    },
+    {
+     "id": "e10-opentelemetry-for-llm-apps",
+     "title": "OpenTelemetry for LLM apps",
+     "level": "core",
+     "added": true
+    },
+    {
+     "id": "e10-online-eval-on-sampled-production-traffic",
+     "title": "Online eval on sampled production traffic",
+     "level": "core",
+     "added": true
+    },
+    {
+     "id": "e10-user-feedback-signals",
+     "title": "User feedback signals (thumbs, edits)",
+     "level": "core",
+     "added": true
+    },
+    {
+     "id": "e10-drift-detection-and-alerting",
+     "title": "Drift detection and alerting",
+     "level": "advanced",
+     "added": true
+    }
+   ],
+   "layer": 13,
+   "slot": 0,
+   "width": 2
+  },
+  {
+   "id": "G1",
+   "title": "Knowledge Graph Fundamentals",
+   "track": "GraphRAG",
+   "added": false,
+   "topics": [
+    {
+     "id": "g1-what-is-a-knowledge-graph",
+     "title": "What is a knowledge graph?",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "g1-graph-theory-fundamentals",
+     "title": "Graph theory fundamentals",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "g1-nodes-and-edges",
+     "title": "Nodes and edges",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "g1-directed-vs-undirected-graphs",
+     "title": "Directed vs undirected graphs",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "g1-weighted-graphs",
+     "title": "Weighted graphs",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "g1-node-and-edge-properties",
+     "title": "Node and edge properties",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "g1-entity-relationships",
+     "title": "Entity relationships",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "g1-graph-traversal",
+     "title": "Graph traversal (BFS/DFS)",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g1-neighbourhood-exploration",
+     "title": "Neighbourhood exploration",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g1-degree-centrality",
+     "title": "Degree centrality",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g1-graph-connectivity",
+     "title": "Graph connectivity",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g1-cycles-and-paths",
+     "title": "Cycles and paths",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g1-ontologies-and-taxonomies",
+     "title": "Ontologies and taxonomies",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g1-knowledge-representation",
+     "title": "Knowledge representation",
+     "level": "core",
+     "added": false
+    }
+   ],
+   "layer": 3,
+   "slot": 2,
+   "width": 5
+  },
+  {
+   "id": "G2",
+   "title": "KG Construction",
+   "track": "GraphRAG",
+   "added": false,
+   "topics": [
+    {
+     "id": "g2-entity-extraction",
+     "title": "Entity extraction",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g2-named-entity-recognition",
+     "title": "Named Entity Recognition (NER)",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g2-relationship-extraction",
+     "title": "Relationship extraction",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g2-entity-resolution",
+     "title": "Entity resolution",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g2-entity-disambiguation",
+     "title": "Entity disambiguation",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g2-coreference-resolution",
+     "title": "Coreference resolution",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g2-knowledge-triplets-subject-predicate-object",
+     "title": "Knowledge triplets: subject, predicate, object",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "g2-llm-based-information-extraction",
+     "title": "LLM-based information extraction",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g2-schema-based-extraction",
+     "title": "Schema-based extraction",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g2-graph-construction-from-unstructured-documents",
+     "title": "Graph construction from unstructured documents",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g2-entity-normalization",
+     "title": "Entity normalization",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g2-duplicate-entity-detection",
+     "title": "Duplicate entity detection",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g2-graph-deduplication",
+     "title": "Graph deduplication",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g2-ontology-design",
+     "title": "Ontology design",
+     "level": "advanced",
+     "added": false
+    }
+   ],
+   "layer": 4,
+   "slot": 2,
+   "width": 6
+  },
+  {
+   "id": "G3",
+   "title": "Graph Databases",
+   "track": "GraphRAG",
+   "added": false,
+   "topics": [
+    {
+     "id": "g3-property-graphs",
+     "title": "Property graphs",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g3-rdf-graphs",
+     "title": "RDF graphs",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g3-graph-database-architecture",
+     "title": "Graph database architecture",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g3-cypher-query-language",
+     "title": "Cypher query language",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g3-sparql-fundamentals",
+     "title": "SPARQL fundamentals",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g3-graph-traversal-queries",
+     "title": "Graph traversal queries",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g3-indexing-and-graph-search",
+     "title": "Indexing and graph search",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g3-graph-updates-and-transactions",
+     "title": "Graph updates and transactions",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g3-tools-to-explore-neo4j-amazon-neptune-networkx",
+     "title": "Tools to explore: Neo4j, Amazon Neptune, NetworkX",
+     "level": "core",
+     "added": false
+    }
+   ],
+   "layer": 4,
+   "slot": 3,
+   "width": 6
+  },
+  {
+   "id": "G4",
+   "title": "GraphRAG Architecture",
+   "track": "GraphRAG",
+   "added": false,
+   "topics": [
+    {
+     "id": "g4-document-ingestion-for-graphrag",
+     "title": "Document ingestion for GraphRAG",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g4-entity-and-relationship-extraction",
+     "title": "Entity and relationship extraction",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g4-knowledge-graph-construction",
+     "title": "Knowledge graph construction",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g4-community-detection",
+     "title": "Community detection",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g4-community-summarization",
+     "title": "Community summarization",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g4-hierarchical-community-structures",
+     "title": "Hierarchical community structures",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g4-graph-indexing",
+     "title": "Graph indexing",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g4-query-processing",
+     "title": "Query processing",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g4-graph-based-retrieval",
+     "title": "Graph-based retrieval",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g4-context-generation-from-a-graph",
+     "title": "Context generation from a graph",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g4-llm-response-generation",
+     "title": "LLM response generation",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g4-microsoft-graphrag-global-search",
+     "title": "Microsoft GraphRAG: global search",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g4-microsoft-graphrag-local-search",
+     "title": "Microsoft GraphRAG: local search",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g4-microsoft-graphrag-drift-search",
+     "title": "Microsoft GraphRAG: DRIFT search",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g4-microsoft-graphrag-community-reports",
+     "title": "Microsoft GraphRAG: community reports",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g4-microsoft-graphrag-hierarchical-graph-organization",
+     "title": "Microsoft GraphRAG: hierarchical graph organization",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g4-lightrag-and-cheaper-graphrag-variants",
+     "title": "LightRAG and cheaper GraphRAG variants",
+     "level": "advanced",
+     "added": true
+    }
+   ],
+   "layer": 9,
+   "slot": 2,
+   "width": 3
+  },
+  {
+   "id": "G5",
+   "title": "Graph Retrieval Strategies",
+   "track": "GraphRAG",
+   "added": false,
+   "topics": [
+    {
+     "id": "g5-entity-based-retrieval",
+     "title": "Entity-based retrieval",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g5-relationship-based-retrieval",
+     "title": "Relationship-based retrieval",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g5-neighbourhood-retrieval",
+     "title": "Neighbourhood retrieval",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g5-multi-hop-graph-traversal",
+     "title": "Multi-hop graph traversal",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g5-path-based-retrieval",
+     "title": "Path-based retrieval",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g5-subgraph-extraction",
+     "title": "Subgraph extraction",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g5-community-based-retrieval",
+     "title": "Community-based retrieval",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g5-graph-embeddings",
+     "title": "Graph embeddings",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g5-graph-enhanced-vector-search",
+     "title": "Graph-enhanced vector search",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g5-hybrid-graph-vector-retrieval",
+     "title": "Hybrid graph + vector retrieval",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g5-text-to-cypher",
+     "title": "Text-to-Cypher",
+     "level": "core",
+     "added": true
+    }
+   ],
+   "layer": 10,
+   "slot": 2,
+   "width": 3
+  },
+  {
+   "id": "G6",
+   "title": "Advanced Graph Concepts",
+   "track": "GraphRAG",
+   "added": false,
+   "topics": [
+    {
+     "id": "g6-node2vec",
+     "title": "Node2Vec",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g6-graph-neural-networks-fundamentals",
+     "title": "Graph Neural Networks (GNN) fundamentals",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g6-knowledge-graph-completion",
+     "title": "Knowledge graph completion",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g6-link-prediction",
+     "title": "Link prediction",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g6-graph-clustering",
+     "title": "Graph clustering",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g6-leiden-community-detection",
+     "title": "Leiden community detection",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g6-dynamic-knowledge-graphs",
+     "title": "Dynamic knowledge graphs",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g6-temporal-knowledge-graphs",
+     "title": "Temporal knowledge graphs",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g6-multi-modal-knowledge-graphs",
+     "title": "Multi-modal knowledge graphs",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g6-graph-pruning",
+     "title": "Graph pruning",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "g6-graph-summarization",
+     "title": "Graph summarization",
+     "level": "advanced",
+     "added": false
+    }
+   ],
+   "layer": 11,
+   "slot": 2,
+   "width": 4
+  },
+  {
+   "id": "G7",
+   "title": "GraphRAG vs Traditional RAG",
+   "track": "GraphRAG",
+   "added": false,
+   "topics": [
+    {
+     "id": "g7-retrieval-similarity-vs-relationships",
+     "title": "Retrieval: similarity vs relationships",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g7-data-structure-chunks-vs-nodes-and-edges",
+     "title": "Data structure: chunks vs nodes and edges",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g7-best-fit-fact-lookup-vs-relationship-heavy-questions",
+     "title": "Best fit: fact lookup vs relationship-heavy questions",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g7-multi-hop-reasoning",
+     "title": "Multi-hop reasoning",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g7-indexing-complexity-and-cost",
+     "title": "Indexing complexity and cost",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g7-combining-both-in-practice",
+     "title": "Combining both in practice",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "g7-when-not-to-use-graphrag",
+     "title": "When not to use GraphRAG",
+     "level": "core",
+     "added": true
+    }
+   ],
+   "layer": 11,
+   "slot": 3,
+   "width": 4
+  },
+  {
+   "id": "A1",
+   "title": "Agent Foundations",
+   "track": "Agentic AI",
+   "added": false,
+   "topics": [
+    {
+     "id": "a1-what-is-an-ai-agent",
+     "title": "What is an AI agent?",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "a1-llm-apps-vs-ai-agents",
+     "title": "LLM apps vs AI agents",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "a1-agent-architecture",
+     "title": "Agent architecture",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "a1-agent-execution-loop",
+     "title": "Agent execution loop",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "a1-perception-planning-action-and-observation",
+     "title": "Perception, planning, action and observation",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a1-react",
+     "title": "ReAct (reasoning + acting)",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a1-state-management",
+     "title": "State management",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a1-agent-autonomy-levels",
+     "title": "Agent autonomy levels",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a1-deterministic-vs-non-deterministic-workflows",
+     "title": "Deterministic vs non-deterministic workflows",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a1-workflows-vs-agents-when-you-don-t-need-an-agent",
+     "title": "Workflows vs agents: when you don't need an agent",
+     "level": "core",
+     "added": true
+    },
+    {
+     "id": "a1-agent-orchestration",
+     "title": "Agent orchestration",
+     "level": "core",
+     "added": false
+    }
+   ],
+   "layer": 2,
+   "slot": 1,
+   "width": 2
+  },
+  {
+   "id": "A2",
+   "title": "Tool Calling & Execution",
+   "track": "Agentic AI",
+   "added": false,
+   "topics": [
+    {
+     "id": "a2-function-calling-apis",
+     "title": "Function calling APIs",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "a2-tool-definitions-and-schemas",
+     "title": "Tool definitions and schemas",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "a2-tool-selection",
+     "title": "Tool selection",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a2-tool-routing",
+     "title": "Tool routing",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a2-tool-execution",
+     "title": "Tool execution",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a2-tool-response-parsing",
+     "title": "Tool response parsing",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a2-error-handling",
+     "title": "Error handling",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a2-retry-mechanisms",
+     "title": "Retry mechanisms",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a2-tool-chaining",
+     "title": "Tool chaining",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a2-parallel-tool-execution",
+     "title": "Parallel tool execution",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a2-human-approval-before-execution",
+     "title": "Human approval before execution",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a2-tool-permissions-and-access-control",
+     "title": "Tool permissions and access control",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a2-idempotency",
+     "title": "Idempotency",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a2-handling-external-api-failures",
+     "title": "Handling external API failures",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a2-writing-good-tool-descriptions",
+     "title": "Writing good tool descriptions",
+     "level": "core",
+     "added": true
+    }
+   ],
+   "layer": 3,
+   "slot": 3,
+   "width": 5
+  },
+  {
+   "id": "A3",
+   "title": "Planning & Reasoning",
+   "track": "Agentic AI",
+   "added": false,
+   "topics": [
+    {
+     "id": "a3-chain-of-thought-basics",
+     "title": "Chain of Thought basics",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "a3-react-prompting",
+     "title": "ReAct prompting",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a3-task-decomposition",
+     "title": "Task decomposition",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a3-goal-oriented-planning",
+     "title": "Goal-oriented planning",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a3-plan-and-execute",
+     "title": "Plan-and-Execute",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a3-reflection-and-self-criticism",
+     "title": "Reflection and self-criticism",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a3-self-correction",
+     "title": "Self-correction",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a3-tree-of-thoughts",
+     "title": "Tree of Thoughts",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a3-llm-based-decision-making",
+     "title": "LLM-based decision making",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a3-dynamic-replanning",
+     "title": "Dynamic replanning",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a3-handling-failed-plans",
+     "title": "Handling failed plans",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a3-reasoning-under-uncertainty",
+     "title": "Reasoning under uncertainty",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a3-reasoning-models-and-thinking-budgets",
+     "title": "Reasoning models and thinking budgets",
+     "level": "core",
+     "added": true
+    }
+   ],
+   "layer": 3,
+   "slot": 4,
+   "width": 5
+  },
+  {
+   "id": "A4",
+   "title": "Agent Memory",
+   "track": "Agentic AI",
+   "added": false,
+   "topics": [
+    {
+     "id": "a4-short-term-memory",
+     "title": "Short-term memory",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "a4-long-term-memory",
+     "title": "Long-term memory",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "a4-episodic-memory",
+     "title": "Episodic memory",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a4-semantic-memory",
+     "title": "Semantic memory",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a4-procedural-memory",
+     "title": "Procedural memory",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a4-conversation-history-management",
+     "title": "Conversation history management",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a4-memory-summarization",
+     "title": "Memory summarization",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a4-memory-retrieval",
+     "title": "Memory retrieval",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a4-memory-persistence",
+     "title": "Memory persistence",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a4-vector-based-memory",
+     "title": "Vector-based memory",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a4-knowledge-graph-based-memory",
+     "title": "Knowledge-graph-based memory",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a4-memory-consolidation",
+     "title": "Memory consolidation",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a4-forgetting-and-memory-updates",
+     "title": "Forgetting and memory updates",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a4-context-engineering-for-long-running-agents",
+     "title": "Context engineering for long-running agents",
+     "level": "core",
+     "added": true
+    }
+   ],
+   "layer": 5,
+   "slot": 1,
+   "width": 4
+  },
+  {
+   "id": "A5",
+   "title": "Agent Architectures",
+   "track": "Agentic AI",
+   "added": false,
+   "topics": [
+    {
+     "id": "a5-single-agent-architecture",
+     "title": "Single-agent architecture",
+     "level": "basic",
+     "added": false
+    },
+    {
+     "id": "a5-multi-agent-architecture",
+     "title": "Multi-agent architecture",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a5-supervisor-worker",
+     "title": "Supervisor-worker",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a5-hierarchical-agents",
+     "title": "Hierarchical agents",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a5-collaborative-agents",
+     "title": "Collaborative agents",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a5-competitive-agents",
+     "title": "Competitive agents",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a5-sequential-agent-workflows",
+     "title": "Sequential agent workflows",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a5-parallel-agent-workflows",
+     "title": "Parallel agent workflows",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a5-planner-executor",
+     "title": "Planner-executor",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a5-router-based",
+     "title": "Router-based",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a5-agent-swarms",
+     "title": "Agent swarms",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a5-blackboard-architecture",
+     "title": "Blackboard architecture",
+     "level": "advanced",
+     "added": false
+    }
+   ],
+   "layer": 4,
+   "slot": 4,
+   "width": 6
+  },
+  {
+   "id": "A6",
+   "title": "Multi-Agent Systems",
+   "track": "Agentic AI",
+   "added": false,
+   "topics": [
+    {
+     "id": "a6-agent-communication",
+     "title": "Agent communication",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a6-message-passing",
+     "title": "Message passing",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a6-shared-state",
+     "title": "Shared state",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a6-task-delegation",
+     "title": "Task delegation",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a6-agent-specialization",
+     "title": "Agent specialization",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a6-agent-coordination",
+     "title": "Agent coordination",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a6-conflict-resolution",
+     "title": "Conflict resolution",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a6-consensus-mechanisms",
+     "title": "Consensus mechanisms",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a6-agent-handoffs",
+     "title": "Agent handoffs",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a6-deadlock-prevention",
+     "title": "Deadlock prevention",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a6-managing-agent-loops",
+     "title": "Managing agent loops",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a6-multi-agent-orchestration",
+     "title": "Multi-agent orchestration",
+     "level": "advanced",
+     "added": false
+    }
+   ],
+   "layer": 5,
+   "slot": 2,
+   "width": 4
+  },
+  {
+   "id": "A7",
+   "title": "LangGraph",
+   "track": "Agentic AI",
+   "added": false,
+   "topics": [
+    {
+     "id": "a7-state-graphs",
+     "title": "State graphs",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a7-nodes-and-edges",
+     "title": "Nodes and edges",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a7-conditional-edges",
+     "title": "Conditional edges",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a7-checkpointing",
+     "title": "Checkpointing",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a7-persistence",
+     "title": "Persistence",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a7-interrupts-and-human-in-the-loop",
+     "title": "Interrupts and human-in-the-loop",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a7-subgraphs",
+     "title": "Subgraphs",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a7-durable-execution",
+     "title": "Durable execution",
+     "level": "advanced",
+     "added": false
+    }
+   ],
+   "layer": 5,
+   "slot": 3,
+   "width": 4
+  },
+  {
+   "id": "A8",
+   "title": "MCP & A2A",
+   "track": "Agentic AI",
+   "added": false,
+   "topics": [
+    {
+     "id": "a8-mcp-architecture",
+     "title": "MCP architecture",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a8-mcp-clients-and-servers",
+     "title": "MCP clients and servers",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a8-mcp-resources",
+     "title": "MCP resources",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a8-mcp-tools",
+     "title": "MCP tools",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a8-mcp-prompts",
+     "title": "MCP prompts",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a8-transport-mechanisms",
+     "title": "Transport mechanisms (stdio, streamable HTTP)",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a8-mcp-authentication-and-security",
+     "title": "MCP authentication and security",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a8-agent-to-agent-protocol-fundamentals",
+     "title": "Agent-to-Agent (A2A) protocol fundamentals",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a8-build-your-own-mcp-server",
+     "title": "Build your own MCP server",
+     "level": "core",
+     "added": true
+    }
+   ],
+   "layer": 4,
+   "slot": 5,
+   "width": 6
+  },
+  {
+   "id": "A9",
+   "title": "Other Frameworks",
+   "track": "Agentic AI",
+   "added": false,
+   "topics": [
+    {
+     "id": "a9-langchain",
+     "title": "LangChain",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a9-crewai",
+     "title": "CrewAI",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a9-microsoft-autogen",
+     "title": "Microsoft AutoGen",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a9-pydanticai",
+     "title": "PydanticAI",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a9-llamaindex",
+     "title": "LlamaIndex",
+     "level": "core",
+     "added": true
+    },
+    {
+     "id": "a9-provider-agent-sdks",
+     "title": "Provider agent SDKs (OpenAI Agents SDK, Claude Agent SDK)",
+     "level": "core",
+     "added": true
+    },
+    {
+     "id": "a9-framework-or-plain-code-how-to-choose",
+     "title": "Framework or plain code: how to choose",
+     "level": "core",
+     "added": true
+    }
+   ],
+   "layer": 6,
+   "slot": 3,
+   "width": 5
+  },
+  {
+   "id": "A10",
+   "title": "Production Agent Engineering",
+   "track": "Agentic AI",
+   "added": false,
+   "topics": [
+    {
+     "id": "a10-agent-observability",
+     "title": "Agent observability",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a10-execution-tracing",
+     "title": "Execution tracing",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a10-state-persistence",
+     "title": "State persistence",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a10-checkpoint-recovery",
+     "title": "Checkpoint recovery",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a10-timeouts",
+     "title": "Timeouts",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a10-retry-policies",
+     "title": "Retry policies",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a10-rate-limiting",
+     "title": "Rate limiting",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a10-token-and-cost-optimization",
+     "title": "Token and cost optimization",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a10-concurrent-execution",
+     "title": "Concurrent execution",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a10-async-orchestration",
+     "title": "Async orchestration",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a10-infinite-loop-prevention",
+     "title": "Infinite loop prevention",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a10-human-in-the-loop-controls",
+     "title": "Human-in-the-loop controls",
+     "level": "core",
+     "added": false
+    },
+    {
+     "id": "a10-failure-recovery",
+     "title": "Failure recovery",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a10-deterministic-workflow-boundaries",
+     "title": "Deterministic workflow boundaries",
+     "level": "advanced",
+     "added": false
+    }
+   ],
+   "layer": 6,
+   "slot": 4,
+   "width": 5
+  },
+  {
+   "id": "A11",
+   "title": "Agent Security",
+   "track": "Agentic AI",
+   "added": false,
+   "topics": [
+    {
+     "id": "a11-agent-sandboxing",
+     "title": "Agent sandboxing",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a11-tool-security",
+     "title": "Tool security",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a11-prompt-injection",
+     "title": "Prompt injection (direct and indirect)",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a11-excessive-agency",
+     "title": "Excessive agency",
+     "level": "advanced",
+     "added": false
+    },
+    {
+     "id": "a11-least-privilege-credentials-for-tools",
+     "title": "Least-privilege credentials for tools",
+     "level": "advanced",
+     "added": true
+    },
+    {
+     "id": "a11-owasp-top-10-for-llm-applications",
+     "title": "OWASP Top 10 for LLM applications",
+     "level": "core",
+     "added": true
+    }
+   ],
+   "layer": 7,
+   "slot": 2,
+   "width": 3
+  },
+  {
+   "id": "C1",
+   "title": "Capstones & System Design",
+   "track": "Capstones",
+   "added": true,
+   "topics": [
+    {
+     "id": "c1-design-a-docs-q-a-bot-for-a-10k-page-company-wiki",
+     "title": "Design a docs Q&A bot for a 10k-page company wiki",
+     "level": "core",
+     "added": true
+    },
+    {
+     "id": "c1-design-a-customer-support-rag-with-per-tenant-permissions",
+     "title": "Design a customer-support RAG with per-tenant permissions",
+     "level": "core",
+     "added": true
+    },
+    {
+     "id": "c1-design-a-graphrag-system-over-news-articles-for-who-is-conne",
+     "title": "Design a GraphRAG system over news articles for \"who is connected to whom\" questions",
+     "level": "advanced",
+     "added": true
+    },
+    {
+     "id": "c1-design-a-research-agent-that-searches-reads-and-writes-a-cit",
+     "title": "Design a research agent that searches, reads and writes a cited report",
+     "level": "advanced",
+     "added": true
+    },
+    {
+     "id": "c1-design-an-eval-pipeline-that-blocks-a-bad-prompt-change-befo",
+     "title": "Design an eval pipeline that blocks a bad prompt change before release",
+     "level": "advanced",
+     "added": true
+    },
+    {
+     "id": "c1-design-a-multi-agent-coding-assistant-with-human-approval-fo",
+     "title": "Design a multi-agent coding assistant with human approval for risky steps",
+     "level": "advanced",
+     "added": true
+    },
+    {
+     "id": "c1-build-rag-over-your-own-resume-and-projects",
+     "title": "Build: RAG over your own resume and projects (portfolio piece)",
+     "level": "core",
+     "added": true
+    },
+    {
+     "id": "c1-build-an-mcp-server-for-a-spring-boot-service",
+     "title": "Build: an MCP server for a Spring Boot service (bridges backend experience to agents)",
+     "level": "advanced",
+     "added": true
+    }
+   ],
+   "layer": 13,
+   "slot": 1,
+   "width": 2
+  }
+ ],
+ "edges": [
+  [
+   "F1",
+   "F2"
+  ],
+  [
+   "F1",
+   "R1"
+  ],
+  [
+   "F2",
+   "R1"
+  ],
+  [
+   "R1",
+   "R2"
+  ],
+  [
+   "R2",
+   "R3"
+  ],
+  [
+   "R1",
+   "R4"
+  ],
+  [
+   "R4",
+   "R5"
+  ],
+  [
+   "R3",
+   "R6"
+  ],
+  [
+   "R5",
+   "R6"
+  ],
+  [
+   "R6",
+   "R7"
+  ],
+  [
+   "R6",
+   "R8"
+  ],
+  [
+   "R8",
+   "R9"
+  ],
+  [
+   "R7",
+   "R10"
+  ],
+  [
+   "R9",
+   "R10"
+  ],
+  [
+   "E3",
+   "R10"
+  ],
+  [
+   "R10",
+   "R11"
+  ],
+  [
+   "R11",
+   "R12"
+  ],
+  [
+   "R12",
+   "F3"
+  ],
+  [
+   "E1",
+   "E2"
+  ],
+  [
+   "R6",
+   "E2"
+  ],
+  [
+   "E2",
+   "E3"
+  ],
+  [
+   "E3",
+   "E4"
+  ],
+  [
+   "R9",
+   "E4"
+  ],
+  [
+   "E4",
+   "E5"
+  ],
+  [
+   "E5",
+   "E6"
+  ],
+  [
+   "E6",
+   "E7"
+  ],
+  [
+   "E7",
+   "E8"
+  ],
+  [
+   "R1",
+   "G1"
+  ],
+  [
+   "G1",
+   "G2"
+  ],
+  [
+   "G1",
+   "G3"
+  ],
+  [
+   "G2",
+   "G4"
+  ],
+  [
+   "G3",
+   "G4"
+  ],
+  [
+   "R10",
+   "G4"
+  ],
+  [
+   "G4",
+   "G5"
+  ],
+  [
+   "G5",
+   "G6"
+  ],
+  [
+   "G5",
+   "G7"
+  ],
+  [
+   "F2",
+   "A1"
+  ],
+  [
+   "A1",
+   "A2"
+  ],
+  [
+   "A1",
+   "A3"
+  ],
+  [
+   "A2",
+   "A4"
+  ],
+  [
+   "R5",
+   "A4"
+  ],
+  [
+   "A3",
+   "A5"
+  ],
+  [
+   "A5",
+   "A6"
+  ],
+  [
+   "A5",
+   "A7"
+  ],
+  [
+   "A2",
+   "A8"
+  ],
+  [
+   "A7",
+   "A9"
+  ],
+  [
+   "A6",
+   "A10"
+  ],
+  [
+   "A7",
+   "A10"
+  ],
+  [
+   "A10",
+   "A11"
+  ],
+  [
+   "A10",
+   "E9"
+  ],
+  [
+   "E7",
+   "E9"
+  ],
+  [
+   "E9",
+   "E10"
+  ],
+  [
+   "R11",
+   "E10"
+  ],
+  [
+   "R11",
+   "C1"
+  ],
+  [
+   "G7",
+   "C1"
+  ],
+  [
+   "E9",
+   "C1"
+  ]
+ ],
+ "phases": [
+  {
+   "name": "Foundations",
+   "nodes": [
+    "F1",
+    "F2"
+   ],
+   "time": "3-5 days"
+  },
+  {
+   "name": "RAG fundamentals",
+   "nodes": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "R9"
+   ],
+   "time": "2-3 weeks"
+  },
+  {
+   "name": "RAG evaluation",
+   "nodes": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8"
+   ],
+   "time": "1.5-2 weeks"
+  },
+  {
+   "name": "Advanced and production RAG",
+   "nodes": [
+    "R10",
+    "R11",
+    "R12",
+    "F3"
+   ],
+   "time": "2 weeks"
+  },
+  {
+   "name": "GraphRAG",
+   "nodes": [
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5",
+    "G6",
+    "G7"
+   ],
+   "time": "2-3 weeks"
+  },
+  {
+   "name": "Agentic AI",
+   "nodes": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "A7",
+    "A8",
+    "A9",
+    "A10",
+    "A11"
+   ],
+   "time": "3-4 weeks"
+  },
+  {
+   "name": "Agent evaluation and capstones",
+   "nodes": [
+    "E9",
+    "E10",
+    "C1"
+   ],
+   "time": "2 weeks"
+  }
+ ]
+}
