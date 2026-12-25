@@ -6,5 +6,6 @@ import ragIngest from "./rag-ingest.js";
 import embeddings from "./embeddings.js";
 import retrieval from "./retrieval.js";
 import queryRerank from "./query-rerank.js";
+import generation from "./generation.js";
 
-export default { ...foundations, ...ragBasics, ...ragIngest, ...embeddings, ...retrieval, ...queryRerank };
+export default { ...foundations, ...ragBasics, ...ragIngest, ...embeddings, ...retrieval, ...queryRerank, ...generation };
