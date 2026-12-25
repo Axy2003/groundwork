@@ -3,5 +3,7 @@
 import foundations from "./foundations.js";
 import ragBasics from "./rag-basics.js";
 import ragIngest from "./rag-ingest.js";
+import embeddings from "./embeddings.js";
+import retrieval from "./retrieval.js";
 
-export default { ...foundations, ...ragBasics, ...ragIngest };
+export default { ...foundations, ...ragBasics, ...ragIngest, ...embeddings, ...retrieval };
